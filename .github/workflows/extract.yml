@@ -8,7 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          unzip -o ./*.zip -x '.github/*' 'README.md'
+         unzip -o 'AI_TEAM_Source_Project_v2 (1).zip' -x '.github/*' 'README.md'
           git config user.name github-actions
           git config user.email github-actions@github.com
           git add -A
